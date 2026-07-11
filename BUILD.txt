@@ -1,0 +1,14 @@
+Neon Coast Rush
+Build: 1.6.0
+
+This build includes:
+- Layered and filtered engine synthesis with a softer exhaust character
+- Continuous tire-slip and nitro effects with smooth gain transitions
+- Rebalanced collision, checkpoint, countdown, landing and UI sounds
+- Vehicle audio fades immediately on pause, results, menu and hidden tabs
+- No-cache Python development server
+
+Run with:
+  python3 server.py
+
+The start menu must display BUILD 1.6.0.
